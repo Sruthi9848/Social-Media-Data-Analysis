@@ -33,7 +33,7 @@ social-media-analytics-dataset/
 
 ## 🔗 Entity-Relationship Diagram
 
-![Social Media Analytics ERD](social_media_analytics_erd.png)
+
 
 **Relationships:**
 - `posts.user_id` → `users.user_id`
