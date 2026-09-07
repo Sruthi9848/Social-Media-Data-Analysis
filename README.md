@@ -1,7 +1,7 @@
 # Social-Media-Data-Analysis
 A relational dataset simulating a social media platform — users, posts, comments, likes, followers, and hashtags — designed for SQL practice, analytics projects, and database design learning.
 
-**Author:** Devdatta Supnekar
+**Author:** Sruthi Aluvala
 
 ---
 
