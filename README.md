@@ -107,7 +107,7 @@ social-media-analytics-dataset/
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/<your-username>/social-media-analytics-dataset.git
+   git clone https://github.com/<Sruthi9848>/social-media-analytics-dataset.git
    ```
 2. Import the SQL file into MySQL:
    ```bash
