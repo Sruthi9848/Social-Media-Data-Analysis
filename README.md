@@ -115,6 +115,8 @@ social-media-analytics-dataset/
    ```
 3. Explore with sample queries, e.g. most-liked posts, top hashtag categories, or follower growth over time.
 
----
+
+Author - 
+Sruthi Aluvala ---
 
 
